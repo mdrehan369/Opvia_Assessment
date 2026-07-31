@@ -1,0 +1,5 @@
+src-tauri/design_library.db
+src-tauri/design_library.db-journal
+src-tauri/design_library.db-wal
+
+design_library.db
